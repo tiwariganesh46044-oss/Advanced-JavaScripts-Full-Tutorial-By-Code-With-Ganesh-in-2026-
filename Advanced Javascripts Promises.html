@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts Promises </title>
+</head>
+
+<body>
+    <script>
+
+        // 1 ==> Advanced JavaScripts Promises  First Example  ?
+
+        var condition = true;
+        var prom = new Promise(function (resolve, reject) {
+            if (condition) {
+                resolve("Condition is Successfull");
+            }
+            else {
+                reject("Condition is Failure");
+            }
+        });
+        var onfullfilment = (result) => {
+            console.log(result);
+        }
+        var onrejection = (error) => {
+            console.log(error);
+        }
+        prom.then(onfullfilment);
+        prom.catch(onrejection);
+
+
+
+
+        // 2 ==> Advanced JavaScripts Promises  Second Example  ?
+
+        var condition = false;
+        var prom = new Promise(function (resolve, reject) {
+            if (condition) {
+                resolve("Condition is Successfull");
+            }
+            else {
+                reject("Condition is Failure");
+            }
+        });
+        var onfullfilment = (result) => {
+            console.log(result);
+        }
+        var onrejection = (error) => {
+            console.log(error);
+        }
+        prom.then(onfullfilment);
+        prom.catch(onrejection);
+
+
+
+        // 3 ==> Advanced JavaScripts Promises  Third Example  ?
+
+        function prom(complete) {
+            return new Promise(function (resolve, reject) {
+                console.log("fetching Data , Please wait ...");
+                setTimeout(() => {
+                    if (complete) {
+                        resolve("Condition is Successfull");
+                    }
+                    else {
+                        reject("Condition is Failure");
+                    }
+                }, 1000)
+
+            });
+        }
+        var onFullfilment = (result) => {
+            console.log(result);
+        }
+        var onRejection = (error) => {
+            console.log(error);
+        }
+        prom(true).then(onFullfilment).catch(onRejection);
+
+
+
+
+    </script>
+</body>
+
+</html>

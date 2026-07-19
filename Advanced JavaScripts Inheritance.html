@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts Inheritance</title>
+</head>
+
+<body>
+    <script>
+        // 1 ==> Advanced JavaScripts Inheritance ?
+
+        class Employee {
+            hello() {
+                document.write("Hello Ganesh", "<br><hr>");
+            }
+            sorry() {
+                document.write("Sorry Ganesh", "<br><hr>");
+            }
+        }
+        class Manager extends Employee {
+            request() {
+                document.write("Hello Ganesh I am Request You", "<br><hr>");
+            }
+        }
+        class Faculty extends Manager {
+            request1() {
+                document.write("Hello 2 Ganesh I am Request You", "<br><hr>");
+            }
+        }
+        let a = new Faculty();
+        a.hello();
+        a.sorry();
+        a.request();
+        a.request1();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts AJAX </title>
+</head>
+
+<body>
+    <p id="demo">Here We Load Data ..</p>
+    <br>
+    <button onclick="loadData()">Click Me</button>
+    <script>
+        // 1 ==> Advanced JavaScripts AJAX First Example ?
+
+        function loadData() {
+            var xhttp = new XMLHttpRequest();
+            xhttp.onreadystatechange = function () {
+                if (this.readyState === 4 && this.status === 200) {
+                    document.getElementById("demo").innerHTML = this.responseText;
+                }
+                else if (this.readyState === 4 && this.status === 404) {
+                    document.getElementById("demo").innerHTML = "404 Errors Means File Not Found";
+                }
+            }
+            xhttp.open('GET', "Text.txt", true);
+            xhttp.send();
+        }
+
+
+
+        // 2 ==> Advanced JavaScripts AJAX Second Example ?
+
+        function loadData() {
+            var xhttp = new XMLHttpRequest();
+            xhttp.onreadystatechange = function () {
+                if (this.readyState === 4 && this.status === 200) {
+                    document.getElementById("demo").innerHTML = this.responseText;
+                }
+                else if (this.readyState === 4 && this.status === 404) {
+                    document.getElementById("demo").innerHTML = "404 Errors Means File Not Found";
+                }
+            }
+            xhttp.open('GET', "https://jsonplaceholder.typicode.com/users", true);
+            xhttp.send();
+        }
+
+
+
+    </script>
+</body>
+
+</html>

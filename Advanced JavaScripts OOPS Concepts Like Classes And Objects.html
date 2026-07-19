@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts OOPS Concepts</title>
+</head>
+
+<body>
+    <script>
+        // 1 ==> Advanced JavaScripts OOPS Concepts ?
+
+        class Employee {
+            constructor() {               // (i) ==>  Constructor Methods
+                document.write("Hello This is a Constructor Function", "<br><hr>");
+            }
+            hello() {                  //  (ii) ==> Prototype Methods
+                document.write("Hello Ganesh Tiwari ", "<br><hr>");
+            }
+            sorry() {
+                document.write("Sorry Ganesh Tiwari ", "<br><hr>");
+            }
+            static request() {      //  (iii) ==>  Static Methods
+                document.write("Hello This is a Static Function", "<br><hr>");
+            }
+        }
+        let a = new Employee();
+        a.hello();
+        a.sorry();
+        Employee.request(); 
+    </script>
+</body>
+
+</html>

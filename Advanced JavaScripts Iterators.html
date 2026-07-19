@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts Iterators</title>
+</head>
+
+<body>
+    <script>
+
+        // 1 ==> Advanced JavaScripts Iterators ?
+
+
+        var a = ["Apple", "Banana", "Cherry"];
+        var b = a[Symbol.iterator]();
+        console.log(b);
+        console.log(b.next());
+        console.log(b.next());
+        console.log(b.next());
+
+
+
+        // 2 ==> Advanced JavaScripts Iterators ?
+
+
+        var a = ["Apple", "Banana", "Cherry"];
+        var b = a[Symbol.iterator]();
+        console.log(b);
+        console.log(b.next().value);
+        console.log(b.next().done);
+        console.log(b.next());
+        console.log(b.next());
+
+
+
+
+        // 3 ==> Advanced JavaScripts Iterators ?
+
+
+        var a = ["Apple", "Banana", "Cherry", "Mango"];
+        var b = a[Symbol.iterator]();
+        var c = b.next();
+        while (!c.done) {
+            console.log(c.value);
+            c = b.next();
+        }
+
+
+
+        // 4 ==> Advanced JavaScripts Iterators ?
+
+
+        var a = "Ganesh Tiwari";
+        var b = a[Symbol.iterator]();
+        var c = b.next();
+        while (!c.done) {
+            console.log(c.value);
+            c = b.next();
+        }
+
+
+
+
+        // 5 ==> Advanced JavaScripts Iterators ?
+
+
+        var a = "Ganesh Tiwari";
+        for (let char of a) {
+            console.log(char);
+        }
+
+
+
+        // 5 ==> Advanced JavaScripts Iterators ?
+
+
+        function numberIterator(arr) {
+            var nextNum = 0;
+            return {
+                next() {
+                    if (nextNum < arr.length) {
+                        return {
+                            value: arr[nextNum++],
+                            done: false
+                        }
+                    }
+                    else {
+                        return {
+                            done: true
+                        }
+                    }
+                }
+            }
+        }
+        let n = [10, 20, 30, 40, 50];
+        let n1 = numberIterator(n);
+        console.log(n1.next());
+        console.log(n1.next());
+        console.log(n1.next());
+        console.log(n1.next());
+        console.log(n1.next());
+        console.log(n1.next());
+    </script>
+</body>
+
+</html>

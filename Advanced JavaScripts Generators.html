@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts Generators</title>
+</head>
+
+<body>
+    <script>
+        // 1 ==> Advanced JavaScripts Generators ?
+
+        function* test() {
+            yield "First";
+            yield "Second";
+            yield "Third";
+        }
+        var a = test();
+        document.write(a.next().value, "<br><hr>");
+        document.write(a.next().value, "<br><hr>");
+        document.write(a.next().value, "<br><hr>");
+
+
+
+        // 2 ==> Advanced JavaScripts Generators ?
+
+        function* test() {
+            yield "First";
+            yield "Second";
+            yield "Third";
+            yield "Fourth";
+            yield "Fifth";
+        }
+        var a = test();
+        for (let value of a) {
+            console.log(value);
+        }
+
+
+
+
+        // 3 ==> Advanced JavaScripts Generators ?
+
+        function* test() {
+            var nextNum = 300;
+            while (true) {
+                yield (nextNum++);
+            }
+        }
+        var a = test();
+        document.write(a.next().value);
+        document.write(a.next().value);
+        document.write(a.next().value);
+
+
+    </script>
+</body>
+
+</html>

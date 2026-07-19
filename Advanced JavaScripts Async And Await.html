@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts Async And Await Function</title>
+</head>
+
+<body>
+    <script>
+
+        // 1 ==> Advanced JavaScripts Async And Await Function () Return The Promise?
+
+        async function test() {
+            return "Hello Ganesh";
+        }
+        console.log(test());
+
+
+
+        // 2 ==> Advanced JavaScripts Async And Await Function () Return The Promise?
+
+        async function test() {
+            return "Hello Ganesh";
+        }
+        test().then((result) => {
+            console.log(result);
+        });
+
+
+        // 3 ==> Advanced JavaScripts Async And Await Function () Return The Promise?
+
+        var test = async () => {
+            return "Hello Ganesh Tiwari";
+        }
+        test().then((result) => {
+            console.log(result);
+        });
+
+
+
+        // 4 ==> Advanced JavaScripts Async And Await Function () Return The Promise?
+
+        async function test() {
+            console.log("A");
+            await console.log("B");
+            console.log("C");
+        }
+        test();
+        console.log("D");
+        console.log("E");
+
+
+
+        // 5 ==> Advanced JavaScripts Async And Await Function () Return The Promise?
+
+        async function test() {
+            const response = await fetch("student_data.json");
+            const students = await response.json();
+            return students;
+        }
+        test().then((result) => {
+            console.log(result);
+        }).catch((error) => {
+            console.log(error);
+        });
+
+    </script>
+</body>
+
+</html>

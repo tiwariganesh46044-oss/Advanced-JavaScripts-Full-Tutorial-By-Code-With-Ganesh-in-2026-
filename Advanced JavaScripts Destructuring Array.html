@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced JavaScripts Destructuring Array</title>
+</head>
+
+<body>
+    <script>
+        // 1 ==> Advanced JavaScripts Destructuring Array ?
+
+        let user = ["Ganesh", 21, "Banda", ["Male", 25000]];
+        let [name, age, city, [gender, salary]] = user;
+        document.write("Name : ", name, "<br><hr>");
+        document.write("Age : ", age, "<br><hr>");
+        document.write("City : ", city, "<br><hr>");
+        document.write("Gender : ", gender, "<br><hr>");
+        document.write("Salary : ", salary, "<br><hr>");
+
+    </script>
+</body>
+
+</html>
